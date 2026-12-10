@@ -1,0 +1,12 @@
+[
+  {"id": "E1", "subtotal": 540000, "shipping": 30000, "eligible": 540000},
+  {"id": "E2", "subtotal": 540001, "shipping": 30000, "eligible": 540001},
+  {"id": "E3", "subtotal": 1000000, "shipping": 30000, "eligible": 540000},
+  {"id": "E4", "subtotal": 1109999, "shipping": 30000, "eligible": 540001},
+  {"id": "E5", "subtotal": 1110000, "shipping": 30000, "eligible": 0},
+  {"id": "E6", "subtotal": 0, "shipping": 0, "eligible": 0},
+  {"id": "E7", "subtotal": -1, "shipping": 0, "eligible": 0},
+  {"id": "E8", "subtotal": 100.0, "shipping": 0, "eligible": 100.0},
+  {"id": "E9", "subtotal": 600000, "shipping": 0, "eligible": 600000, "voucher_discount": 50000},
+  {"id": "E10", "subtotal": 1110000, "shipping": 30000, "eligible": 540001}
+]

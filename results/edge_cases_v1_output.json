@@ -1,0 +1,59 @@
+[
+  {
+    "id": "E1",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 570000
+  },
+  {
+    "id": "E2",
+    "automatic_discount": 54000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 516001
+  },
+  {
+    "id": "E3",
+    "automatic_discount": 100000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 930000
+  },
+  {
+    "id": "E4",
+    "automatic_discount": 100000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 1039999
+  },
+  {
+    "id": "E5",
+    "automatic_discount": 100000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 1010000
+  },
+  {
+    "id": "E6",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 0
+  },
+  {
+    "id": "E7",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "E8",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "E9",
+    "automatic_discount": 60000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 540000
+  }
+]

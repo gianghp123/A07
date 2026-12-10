@@ -1,0 +1,24 @@
+[PASS] raw CSV has 50 data rows — got 50
+[PASS] clean.csv matches independent recomputation
+[PASS] excluded.csv matches independent recomputation
+[PASS] summary.json matches independent recomputation
+[PASS] valid orders = 20
+[PASS] revenue = 8,956,900
+[PASS] clean + excluded = 50 rows
+[PASS] clean has 20 rows
+[PASS] excluded has 30 rows
+[PASS] no duplicate order_id in clean
+[PASS] all clean revenue is a non-negative integer
+[PASS] revenue_by_customer sums to total
+[PASS] reason counts
+[PASS] excluded row numbers are unique and in 2..last physical line
+[PASS] zero-revenue order O030 is kept
+[PASS] O006 is converted once at 27 USD
+[PASS] O012 missing amount is not imputed
+[PASS] naive report total = 19,680,154 — got 19680154
+[PASS] excluded raw total = 11,390,127
+[PASS] USD uplift = 666,873
+[PASS] report-to-correct reconciliation identity
+[PASS] report overstatement = 10,723,254
+
+ALL CHECKS PASSED
